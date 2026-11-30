@@ -1,0 +1,10 @@
+name = "faisaliyya-shopping-complex"
+compatibility_date = "2026-11-30"
+compatibility_flags = ["nodejs_compat"]
+[[d1_databases]]
+binding = "DB"
+database_name = "faisaliyya"
+database_id = "9a2ced1f-15ef-4c34-a846-6a0264ee7a5f"
+[assets]
+directory = "./"
+not_found_handling = "single-page-application"
